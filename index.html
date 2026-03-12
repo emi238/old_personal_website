@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="'en">
+    <head>
+        <meta charset="UTF-8">
+        <!-- Ensuring the page renders properly in the internet explorer through the latest engine available  -->
+        <meta http-equiv="X-UA-Compatible" content=""IE=edge>
+        <!-- Ensuring the width matches the device screen to fit the content well (responsiveness) -->
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Emily Ho - My Website</title>
+        <link href="style.css" rel="stylesheet">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"/>
+    </head>
+    <body class="background">
+        <header>
+            <!-- Navigation Bar -->
+            <!-- Reference: Envato Tuts. (2021). How to Build a Responsive Navigation Bar with Flexbox. Www.youtube.com. https://www.youtube.com/watch?v=pnpDhdVUERY -->
+            <!-- Reference: Web Dev Tutorials. (2022). JavaScript - How to Create a Responsive Hamburger Menu with HTML, CSS, & JavaScript. Www.youtube.com. https://www.youtube.com/watch?v=flItyHiDm7E -->
+            <!-- Note: Inspiration of the element layout in HTML to build a navbar from Envato, learnt how to implement and animate the hamberger menu from Web Dev Tutorials.  -->
+            <nav class="navbar">
+                <a href="#Home"><img class="Mlogo" src="images/M.png" alt="M. Logo"/></a>
+
+                <ul class="nav_menu"> 
+                     <li class="nav_webpage">
+                        <a href="#About_Me" class="active">About Me</a>
+                    </li>
+                    <li class="nav_webpage">
+                        <a href="#Projects">Projects</a>
+                    </li>
+                    <li class="nav_webpage">
+                        <a href="#Employment">Employment</a>
+                    </li>
+                    <li class="nav_webpage">
+                        <a href="#Achievements">Achievements</a>
+                    </li>
+                    <li class="nav_webpage">
+                        <a href="#Contact_Me">Contact Me</a>
+                    </li>
+                </ul>
+                 <ul class="offsite"> 
+                    <li>
+                        <a class="email" href="mailto:emilyho238@outlook.com"><img class="email" src="images/gmail.png" alt="Email:emilyho238@outlook.com"/></a>
+                        <a class="linkedin" href="https://www.linkedin.com/in/emily-ho-85374225b" target="_blank"><img class="linkedin" src="images/Linkedin.png" alt="Linkedin Profile"/></a>
+                        <a class="github" href="https://github.com/emi238" target="_blank"><img class="github" src="images/github.png" alt="Github Profile"/></a>
+                    </li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </nav> 
+        </header>  
+
+        <!-- Core Website  -->
+        <div class="body">
+
+            <!-- Main Home Page -->
+            <main id="Home" class="pageone">
+                <article class="main_text">
+                    <section class="title_text">
+                        <h1 class="title">Emily Ho</h1>
+                        <hr class="line">
+                        <h2 class="subtitle">Venture Capital and Design</h2>
+                        <h3 class="sub_subtitle">B.Com & IT Student @ UQ</h3>
+                    </section>
+                    <figure id="downarrow" class="downarrow">
+                            <img class="downbutton" src="images/down_button.svg" alt="Next Page Button"/>
+                    </figure>
+                </article>
+            </main>
+
+            <!-- About Me Page  -->
+            <main id="About_Me" class="pagetwo">
+                <article class="pagetwo_content">
+                    <header>
+                        <h1 class="about">About Me</h1>
+                        <hr class="line_two">
+                    </header>
+                    <section>
+                        <p class="about_description">
+                        My name is Emily and welcome to my page! 
+                        <br>
+                        Tap the play button to hear my story or instead, you can click to read below:
+                        </p>
+                    </section>
+                    <!-- Toggle Button -->
+                        <button id="transcript_toggle" aria-controls="transcript">Transcript
+                            <span class="caret"></span>
+                        </button>
+                        <section>
+                        <div id="transcript">
+                                Hi! My name is Emily and I am a first-year Commerce and IT student at UQ. I am passionate about technology, human centric design and entrepreneurship. 
+                                My role out of uni consists of being an investment associate at NextGen Ventures and a banking advisor at NAB.
+                                I am always looking to meet like-minded people so please don't hesitate to reach out! 
+                        </div>
+                        </section>
+                </article>
+                    <!-- Introduction Video  -->
+                <section>
+                    <video class="about_vid" controls poster="images/intro_video.png">
+                        <source src="images/introduction.mp4" type="video/mp4">
+                        Your browser does not support the video tag!
+                    </video>
+                </section>
+            </main>
+            
+            <!-- Project Page -->
+            <main id="Projects" class="pagethree">
+                <section class="project_title">
+                    <header>
+                        <h1 class="pj_title" >Projects</h1>
+                        <hr class="line_two">
+                    </header>
+                </section>
+                <section class="project_one">
+                    <article class="projectone">
+                        <h1 class="pj_one_title">Econometrics</h1>
+                        <p class="pj_one_descript">
+                            R Project: Performing statistical analysis on  the effect between growth and inflation from “Income and Democracy” American Economic Review, 2008, 98:3 808-842.
+                        </p>
+                    </article>
+                    <figure class="img_container_pjone">
+                        <img class="backgroundone" src="images/pjone.svg" alt="Lilac Background">
+                        <img class="econ" src="images/econometrics.svg" alt="Screenshot of Econometrics Code">
+                    </figure>
+                </section>
+
+                <section class="project_two">
+                    <article class="projecttwo">
+                        <h1 class="pj_two_title">WACC Report</h1>
+                        <p class="pj_two_descript">
+                            Python Project: Extracted and predicted BHP credit rating from Bloomberg Terminal to calculate WACC.
+                        </p>
+                    </article>
+                    <figure class="img_container_pjtwo">
+                        <img class="backgroundtwo" src="images/pjtwo.svg" alt="Lilac Background">
+                        <img class="finm" src="images/wacc.svg" alt="Screenshot of WACC Python Code">
+                    </figure>
+                </section>
+            </main>
+
+            <!-- Employment Page -->
+            <main id="Employment" class="pagefour">
+                    <article class="info_and_title">
+                        <header class="employment_title"> 
+                            <h1>Employment</h1>
+                            <hr class="line_three">
+                        </header>
+                        <figure class="help_documentation">
+                            <img id="hover_help" class="info_icon" src="images/info.png" alt="Help and Documentation Button">
+                            <figcaption id="help">
+                                <p class="documentation">Click on each employment history to view roles and responsibilities!</h3>
+                            </figcaption>
+                        </figure>
+                    </article>
+                    <section class="top_line_employment">
+                        <figure class="buzzkid" id="buzzkid">
+                            <img class="buzzkid_logo" src="images/buzzkid.png" alt="Buzzkid Logo">
+                            <h3 class="bk_timeframe">2019-2020</h3>
+                            <h4 class="instructions">click to see more!</h4>
+                        </figure>
+                        <figure class="glassons" id="glassons">
+                            <img class="glassons_logo" src="images/glassons.png" alt="Glassons Logo">
+                            <h3 class="glassons_timeframe">2020-2021</h3>
+                            <h4 class="instructions">click to see more!</h4>
+                        </figure>
+                        <figure class="nextgen" id="nextgen">
+                            <img class="nextgen_logo" src="images/nextgen.png" alt="NextGen Logo">
+                            <h3 class="ng_timeframe">2023-Present</h3>
+                            <h4 class="instructions">click to see more!</h4>
+                        </figure>
+                    </section>
+
+                    <section class="bottom_line_employment">
+                        <figure class="cottonon" id="cottonon">
+                            <img class="cottonon_logo" src="images/cottonon.png" alt="Cotton On Logo">
+                            <h3 class="co_timeframe">2020-2021</h3>
+                            <h4 class="instructions">click to see more!</h4>
+                        </figure>
+                        <figure class="nab" id="nab">
+                            <img class="nab_logo" src="images/nab.png" alt="NAB Logo">
+                            <h3 class="nab_timeframe">2023-Present</h3>
+                            <h4 class="instructions">click to see more!</h4>
+                        </figure>
+                        <figure class="degrees" id="degrees">
+                                <img class="degrees_logo" src="images/180degrees.png" alt="180Degrees Logo">
+                                <h3 class="degrees_timeframe">2024-Present</h3>
+                            <h4 class="instructions">click to see more!</h4>
+                        </figure>
+                    </section>
+
+                            <!-- Popup/Modal -->
+                    <section id="buzzkid_popup" class="modal">
+                        <div class="modal_content">
+                            <header class="headliner">
+                                <img class="buzzkid_logo" src="images/buzzkid.png" alt="Buzzkid Logo">
+                                <h1 class="job_title">Online English Tutor</h1>
+                                <span class="close" id="close_buzzkid" aria-label="Close">&times;</span>
+                            </header>
+                            <article class="job_description">
+                                <p class="job_timeframe">Aug 2019-Aug 2020</p>
+                                <p class="about_company"><strong>Buzzkid is a VC backed tutoring company, fostering education in English for students in China with tutors overseas</strong></p>
+                                    <ul>
+                                        <li class="role_list">Conducted 60+ tutoring sessions for over 40+ overseas Chinese students</li>
+                                        <li class="role_list">Frequently communicated with parents regarding student's progress and feedback</li>
+                                        <li class="role_list">Evaluated student's progress through vocabulary, grammar, pronunciation </li>
+                                    </ul>              
+                            </article>
+                        </div>
+                    </section>
+                    
+                    <section id="glassons_popup" class="modal">
+                        <div class="modal_content">
+                            <header class="headliner">
+                                <img class="glassons_logo" src="images/glassons.png" alt="Glassons Logo">
+                                <h1 class="job_title">Christmas Casual Stylist</h1>
+                                <span class="close" id="close_glassons" aria-label="Close">&times;</span>
+                            </header>
+                            <article class="job_description">
+                                <p class="job_timeframe">Oct 2020-Feb 2021</p>
+                                <p class="about_company"><strong>Glassons is a popular women's fashion retailer renowned for their affordable, quality and sustainable fashion.</strong></p>
+                                    <ul>
+                                        <li class="role_list">Responsible for handling POS systems, cash and end of day balancing</li>
+                                        <li class="role_list">Monitored and ordered back-end stock using ordering management systems</li>
+                                        <li class="role_list">Achieved daily KPI's in terms of ATC, IPS and email sign-ups</li>
+                                    </ul>              
+                            </article>
+                        </div>
+                    </section>
+
+                    <section id="nextgen_popup" class="modal">
+                        <div class="modal_content">
+                            <header class="headliner">
+                                <img class="nextgen_logo" src="images/nextgen.png" alt="NextGen Ventures Logo">
+                                <h1 class="job_title">Investment Associate</h1>
+                                <span class="close" id="close_nextgen" aria-label="Close">&times;</span>
+                            </header>
+                            <article class="job_description">
+                                <p class="job_timeframe">Dec 2023-Present</p>
+                                <p class="about_company"><strong>NextGen Ventures are student-led VC fund investing in student founders</strong></p>
+                                    <ul>
+                                        <li class="role_list">Outsourced 16+ student founders and actively managed relations.</li>
+                                        <li class="role_list">Drafted investment memorandums to NextGen&apos;s investment committee for funding rounds.</li>
+                                        <li class="role_list">Coordinated events with UQIES Society</li>
+                                    </ul>              
+                            </article>
+                        </div>
+                    </section>
+
+                    <section id="cottonon_popup" class="modal">
+                        <div class="modal_content">
+                            <header class="headliner">
+                                <img class="cottonon_logo" src="images/cottonon.png" alt="Cotton On Logo">
+                                <h1 class="job_title">Christmas Casual</h1>
+                                <span class="close" id="close_cottonon" aria-label="Close">&times;</span>
+                            </header>
+                            <article class="job_description">
+                                <p class="job_timeframe">May 2020-Oct 2021</p>
+                                <p class="about_company"><strong>Cotton On is a global fashion and lifestyle brand from Australia</strong></p>
+                                    <ul>
+                                        <li class="role_list">Acheived and hit KPIs - WAP (with any purchase), perks, foundation, ATC, IPS.</li>
+                                        <li class="role_list">Maintained cleanliness throughout the store and efficient visual merchandising.</li>
+                                        <li class="role_list">In charge of maintaining efficient stock inventory and unpacking of products to the floor.</li>
+                                    </ul>              
+                            </article>
+                        </div>
+                    </section>
+
+                    <section id="nab_popup" class="modal">
+                        <div class="modal_content">
+                            <header class="headliner">
+                                <img class="nab_logo" src="images/nab.png" alt="National Australian Bank Logo">
+                                <h1 class="job_title">Banking Customer Advisor</h1>
+                                <span class="close" id="close_nab" aria-label="Close">&times;</span>
+                            </header>
+                            <article class="job_description">
+                                <p class="job_timeframe">May 2023-Present</p>
+                                <p class="about_company"><strong>National Australia Bank is one of Australia's big four banks and leading providers of lending</strong></p>
+                                    <ul>
+                                        <li class="role_list">Oversaw customer services: tellers, unsecured lending, bereavement, and fraud investigation.</li>
+                                        <li class="role_list">Completed Kaplan's Personal Advice Tier 2 accreditation and unsecured lending accreditation.</li>
+                                    </ul>              
+                            </article>
+                        </div>
+                    </section>
+
+                    <section id="degrees_popup" class="modal">
+                        <div class="modal_content">
+                            <header class="headliner">
+                                <img class="degrees_logo" src="images/180degrees.png" alt="180 Degrees Consulting Logo">
+                                <h1 class="job_title">Consultant and Technical Developer</h1>
+                                <span class="close" id="close_degrees" aria-label="Close">&times;</span>
+                            </header>
+                            <article class="job_description">
+                                <p class="job_timeframe">Mar 2024-Present 2020</p>
+                                <p class="about_company"><strong>180 Degrees is an student-led non-for-profit consultancy</strong></p>
+                                    <ul>
+                                        <li class="role_list">Cosnulting with ARK Energy to build an AI model</li>
+                                        <li class="role_list">Consists of coding in python for webscrapping, LLMs and document generation modules</li>
+                                        <li class="role_list">Leading documentation generation to PPT slides through python-pptx.</li>
+                                    </ul>              
+                            </article>
+                        </div>
+                    </section>
+            </main>
+
+            <!-- Achievements Page -->
+            <!-- Reference; Devression. (2022). How To Make Ecommerce Website Image Slider with HTML CSS Javascript -EASY TUTORIAL. Www.youtube.com. https://www.youtube.com/watch?v=OQZNAMjC6Vg -->
+            <!-- Note: Inspiration of HTML layout fo the carousel and similar styling in CSS, Javascript was written alternatively. -->
+            <main id="Achievements" class="pagefive">
+                <section class="carousel">
+                    <header class="achievements">
+                        <h2 class="achievements_title">Achievements</h2>
+                        <hr class="line_four">
+                    </header>
+                    <div class="carousel_buttons">
+                        <button class="pre-btn"><img class="left_btn" src="images/back_button.png" alt="back_button">
+                        </button>
+                        <button class="nxt-btn"><img class="right_btn" src="images/next_button.png" alt="next_button">
+                        </button>
+                    </div>
+                    <div class="container">
+                        <article class="card">
+                            <figure class="images">
+                                <img src="images/uqsic.png" class="thumbnail" alt="Photo of team at UQSIC">
+                            </figure>
+                            <figcaption class="info">
+                                <h2 class="caption-title">UQSIC Circular Economy Hackathon</h2>
+                                <p class="caption-short-description">2024 Third Place</p>
+                            </figcaption>
+                        </article>
+                        <article class="card">
+                            <figure class="images">
+                                <img src="images/qtc.png" class="thumbnail" alt="Photo of team at QIC">
+                            </figure>
+                            <figcaption class="info">
+                                <h2 class="caption-title">Queensland Treasury Corporation </h2>
+                                <p class="caption-short-description">Treasury Management Challenge 2023 Winner </p>
+                            </figcaption>
+                        </article>
+                        <article class="card">
+                            <figure class="images">
+                                <img src="images/uqwn.png" class="thumbnail" alt="Photo of UQWN">
+                            </figure>
+                            <figcaption class="info">
+                                <h2 class="caption-title">Sponsorship Director</h2>
+                                <p class="caption-short-description">Elected for UQWN and UQBC</p>
+                            </figcaption>
+                        </article>
+                        <article class="card">
+                            <figure class="images">
+                                <img src="images/fmaa.png" class="thumbnail" alt="Photo of FMMA Team">
+                            </figure>
+                            <figcaption class="info">
+                                <h2 class="caption-title">FMAA MCCC Management Consulting Case Comp </h2>
+                                <p class="caption-short-description">2024 Queensland Finalists</p>
+                            </figcaption>
+                        </article>
+                        <article class="card">
+                            <figure class="images">
+                                <img src="images/jse.png" class="thumbnail" alt="Photo of JSE Violin 2">
+                            </figure>
+                            <figcaption class="info">
+                                <h2 class="caption-title">Queensland Youth Orchestras</h2>
+                                <p class="caption-short-description">2016 JSE Second Violin Leader</p>
+                            </figcaption>
+                        </article>
+                        <article class="card">
+                            <figure class="images">
+                                <img src="images/qyo2.png" class="thumbnail" alt="Photo of FMMA Team">
+                            </figure>
+                            <figcaption class="info">
+                                <h2 class="caption-title">Queensland Youth Orchestras</h2>
+                                <p class="caption-short-description">2019 QYO2 Second Violin Leader</p>
+                            </figcaption>
+                        </article>
+                        <article class="card">
+                            <figure class="images">
+                                <img src="images/awards.png" class="thumbnail" alt="Awards Night">
+                            </figure>
+                            <figcaption class="info">
+                                <h2 class="caption-title">Awards Ceremony</h2>
+                                <p class="caption-short-description">Economics Subject Prize, Academic Honours, ATAR DUX</p>
+                            </figcaption>
+                        </article>
+                        <article class="card">
+                            <figure class="images">
+                                <img src="images/strings.png" class="thumbnail" alt="String Awards">
+                            </figure>
+                            <figcaption class="info">
+                                <h2 class="caption-title">Indooropilly Sympony Orchestra and Chamber Strings</h2>
+                                <p class="caption-short-description">2023 Strings Captain</p>
+                            </figcaption>
+                        </article>
+                    </div>
+                </section>
+            </main>
+
+            <!-- Contact Me Page -->
+            <!-- Reference: JavaScript Academy. (2021, October 10). Form validation using Javascript on the client side for beginners. YouTube. https://www.youtube.com/watch?v=CYlNJpltjMM&t=72s -->
+            <!-- Note: Aided HTML structuring, learnt to add the class='error' for CSS and Javascript -->
+            <main id="Contact_Me" class="pagesix">
+                <section class="contact_content">
+                    <figure>
+                        <img src="images/coffee.png" class="coffee_photo" alt="String Awards">
+                    </figure>
+                    <section class="contact_layout">
+                        <article class="contact">
+                            <header> 
+                            <h1 class="contact_title">Let's Talk Over Coffee!</h1>
+                            </header>
+                            <section class="contact_form" id="form">
+                                <form method="get" action="index.html" id="form">
+                                  <div class="field">
+                                    <label for="name">Name:</label>
+                                    <input type="text" id="name" name="name" placeholder="John Doe">
+                                    <div class="error"></div>
+                                  </div>
+                                  <div class="field">
+                                    <label for="email">Email:</label>
+                                    <input type="email" id="email" name="email" placeholder="email@example.com">
+                                    <div class="error"></div>
+                                  </div>
+                                  <div class="field">
+                                    <label for="subject">Subject:</label>
+                                    <input type="text" id="subject" name="subject" placeholder="Coffee Chat?">
+                                    <div class="error"></div>
+                                  </div>
+                                  <div class="field">
+                                    <label for="message">Message:</label>
+                                    <textarea id="message" name="message" placeholder="Hi Em..."></textarea>
+                                    <div class="error"></div>
+                                  </div>
+                                  <div class="buttons">
+                                    <button class="clear_button" id="clear_button" type="clear">Clear</button>
+                                  <button class="submit_button" id="submit_button" type="submit">Submit</button>
+                                  </div>
+                                  
+                                </form>
+                            </section>
+                            <div id="successMessage" class="success_message">
+                                <img class="submit_success" src="images/submit_success.svg" alt="Submitted! Thanks for arranging a chat with me and talk to you soon.">
+                            </div>
+                        </article>
+                    </section>
+                </section>
+            </main>   
+        </div>
+        <!-- Linking JavaScript Sheet  -->
+        <script src="script.js"></script>
+    </body>
+</html>
